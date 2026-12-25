@@ -1,771 +1,35 @@
 {
- "updated": "2026-12-25T03:37:03Z",
+ "updated": "2026-12-25T11:29:38Z",
  "sections": {
-  "tech": [
-   {
-    "id": "1409c53f0b3772",
-    "title": "חברות AI מחזקות אספקה של שבבי זיכרון לשנים רבות",
-    "summary": "חברות בינה מלאכותית נכנסות להסכמי אספקה לטווח ארוך של עד 7 שנים לשבבי זיכרון, כדי להבטיח מתקני נתונים ולהימנע מעיכובים יקרים.",
-    "kicker": "שבבים",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
-    "src": "tomshw",
-    "src_name": "Tom's Hardware",
-    "lang": "en",
-    "img": "https://cdn.mos.cms.futurecdn.net/7kzT6AooiLQM6sBGz8YDKg-1920-80.jpg",
-    "credit": "Samsung",
-    "ts": "2026-12-24T21:00:00Z",
-    "score": 75
-   },
-   {
-    "id": "bb89e41a925745",
-    "title": "הולנד חוסמת משקפיים חכמים של מטא בגלל חשיפת פרטיות",
-    "summary": "הולנד הפכה למדינה הראשונה בעולם שחוסמת את המכירה של משקפיים חכמים של מטא, וטוענת שהשימוש בהם עלול לגרום לפרצות פרטיות בקנה מידה גדול.",
-    "kicker": "פרטיות דיגיטלית",
-    "url": "https://www.thetimes.com/uk/technology-uk/article/dutch-court-bans-meta-smart-glasses-netherlands-tr2f8lmbp",
-    "src": "thetimes",
-    "src_name": "The Times",
-    "lang": "en",
-    "img": null,
-    "credit": "The Times",
-    "ts": "2026-12-25T03:34:31Z",
-    "score": 65
-   },
-   {
-    "id": "3db8d5d122aa00",
-    "title": "נחושת: חוסם 332 מיליארד דולר בהשקעות כרייה למרות ירידת מחירים",
-    "summary": "מחירי נחושת נמצאים בשפל שנתי, אך נדרשת השקעה של 332 מיליארד דולר בכרייה חדשה כדי לסגור פער היצע צפוי עד 2050.",
-    "kicker": "סחורות",
-    "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-    "src": "cnbc",
-    "src_name": "CNBC",
-    "lang": "en",
-    "img": null,
-    "credit": "CNBC",
-    "ts": "2026-12-25T02:26:05Z",
-    "score": 65
-   },
-   {
-    "id": "809a71a9683a51",
-    "title": "4 דגמי טסלה חדשים בעולם ב־2027",
-    "summary": "טסלה מתכננת השקות משמעותיות ב־2027, כולל דגם חדש לחלוטין, וריאנט חדש ופרידה מאחד הרכבים המעוררי המחלוקת ביותר שלה.",
-    "kicker": "גאדג׳טים",
-    "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
-    "src": "engadget",
-    "src_name": "Engadget",
-    "lang": "en",
-    "img": "https://www.engadget.com/img/gallery/4-new-tesla-models-making-their-debut-in-2027/l-intro-1798086239.jpg",
-    "credit": "Engadget",
-    "ts": "2026-12-24T21:00:00Z",
-    "score": 65
-   },
-   {
-    "id": "70cc4410fdcf40",
-    "title": "יבוא ציוד ייצור שבבים לסין הגיע לשיא של 31.5 מיליארד דולר",
-    "summary": "סין המשיכה לרכוש ציוד ייצור וויפרים בגדלים שיא למרות הקשדות על יצוא של מדינות מערביות, מה שמעיד על כושר וגורבות של תעשיית המחצבות הסינית.",
-    "kicker": "שבבים",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
-    "src": "tomshw",
-    "src_name": "Tom's Hardware",
-    "lang": "en",
-    "img": "https://cdn.mos.cms.futurecdn.net/sF5kjc768gySpL2e9YSSqA-1920-80.jpg",
-    "credit": "ASML",
-    "ts": "2026-12-24T14:30:00Z",
-    "score": 70
-   },
-   {
-    "id": "ef080b5efb9135",
-    "title": "עובדי מטא הודו: מודלי AI שלנו עלולים למשוך קוראים מהאתרים של מפרסמים",
-    "summary": "בעדות בתיק הדין נגד מטא, עובדי החברה מודים שמודלי ה־AI שלהם עלולים לפגוע בתנועה של קוראים לאתרי חדשות וגם לא חולקים את ההכנסות עם המפרסמים.",
-    "kicker": "AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "src": "verge",
-    "src_name": "The Verge",
-    "lang": "en",
-    "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "credit": "The Verge",
-    "ts": "2026-12-24T13:08:03Z",
-    "score": 72
-   },
-   {
-    "id": "a4733e88d3bf58",
-    "title": "ההנפקה המבטיחה של השנה: פרודלים איבדה מחצית מערכה",
-    "summary": "חברת פרודלים הונפקה בשווי 2.1 מיליארד שקל אך מאז איבדה יותר ממחצית מהערך שלה, במחזור צפוף של סטארטאפים ישראליים שמתקשים לתרגם גדילה להרווחיות.",
-    "kicker": "סטארטאפים",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001568766#utm_source=RSS",
-    "src": "globes",
-    "src_name": "גלובס",
-    "lang": "he",
-    "img": "https://res.cloudinary.com/globes/image/upload/c_auto,g_north,h_392,w_800/l_26to27_dzbp7e/c_scale,fl_relative,w_0.31/fl_layer_apply,fl_no_overflow,g_north_east/v1770632988/direct/Tsahi_Barak_Prodalim_CEO_zqyygu.jpg",
-    "credit": "גלובס",
-    "ts": "2026-12-24T12:40:00Z",
-    "score": 72
-   },
-   {
-    "id": "0906188ab5b174",
-    "title": "ביקוש לכסף מזומן בקנדה עולה לאחר אזהרה של סייבר",
-    "summary": "אזרחים קנדיים מתקשים להוציא כסף מזומן לאחר שהממשלה הזהירה מפני סכנת התקפת סייבר או הפסקה דיגיטלית בבנקאות.",
-    "kicker": "סייבר",
-    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-    "src": "bbc",
-    "src_name": "BBC",
-    "lang": "en",
-    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-    "credit": "BBC",
-    "ts": "2026-12-24T19:16:27Z",
-    "score": 60
-   },
-   {
-    "id": "80b54813167264",
-    "title": "תקלת תצוגה בבנק לאומי - חשבונות \"התאפסו\" בטעות",
-    "summary": "לקוחות בנק לאומי דיווחו על איפוס חריג של יתרות ניירות ערך בחשבונותיהם, אך התקלה טופלה תוך שעה והמנכ״ל הבהיר שזו לא מתקפת סייבר.",
-    "kicker": "סייבר",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001569030#utm_source=RSS",
-    "src": "globes",
-    "src_name": "גלובס",
-    "lang": "he",
-    "img": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1730022115/direct/%D7%9E%D7%A0%D7%9B%D7%9C_%D7%91%D7%A0%D7%A7_%D7%9C%D7%90%D7%95%D7%9E%D7%99_%D7%97%D7%A0%D7%9F_%D7%A4%D7%A8%D7%99%D7%93%D7%9E%D7%9F_%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%90%D7%95%D7%A8%D7%9F_%D7%93%D7%90%D7%99_3__Sanitized_gz4xpy.jpg",
-    "credit": "גלובס",
-    "ts": "2026-12-24T19:10:00Z",
-    "score": 60
-   },
-   {
-    "id": "dd87d41dc2fa5c",
-    "title": "Rabbit R1 מקבל \"הולדה מחדש\" עם עדכון תוכנה OS3",
-    "summary": "Rabbit שדרגה את הגאדג׳ט R1 עם מערכת הפעלה חדשה המכונה \"agentic operating system\", במטרה להחיות מכשיר שקיבל קבלה קרה בשוק.",
-    "kicker": "AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-    "src": "verge",
-    "src_name": "The Verge",
-    "lang": "en",
-    "img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "credit": "The Verge",
-    "ts": "2026-12-24T18:00:00Z",
-    "score": 60
-   },
-   {
-    "id": "25d207dd94a838",
-    "title": "Samsung ו־SK Hynix מציגות שתי דרכים להתגבר על מגבלות ה־DRAM של היום",
-    "summary": "שתי ענקיות הזיכרון מציעות פתרונות שונים לדור הבא של זיכרון מחשבים: Samsung בעומקה עד 16 שכבות, ו־SK Hynix בהורדת הקבל מהעיצוב.",
-    "kicker": "זיכרון",
-    "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
-    "src": "tomshw",
-    "src_name": "Tom's Hardware",
-    "lang": "en",
-    "img": "https://cdn.mos.cms.futurecdn.net/7kzT6AooiLQM6sBGz8YDKg-1920-80.jpg",
-    "credit": "Samsung",
-    "ts": "2026-12-24T14:20:00Z",
-    "score": 65
-   },
-   {
-    "id": "335301fe5eb32f",
-    "title": "ה־FCC אסרה יבוא ומכירת רחפנים וממצלמות DJI ״משודורגות״",
-    "summary": "הממשל האמריקני אסר על מכירת מצלמות Xtra ומוצרי רחפנים מחברות שונות שחשובות כחידוש של ציוד DJI המקורי.",
-    "kicker": "סייבר",
-    "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
-    "src": "engadget",
-    "src_name": "Engadget",
-    "lang": "en",
-    "img": "https://www.engadget.com/img/gallery/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/l-intro-1798120451.jpg",
-    "credit": "Engadget",
-    "ts": "2026-12-24T13:55:27Z",
-    "score": 65
-   },
-   {
-    "id": "8921d9d00217f9",
-    "title": "טסלה מסרה את ה-Cybercab הראשון לצרכן חיצוני",
-    "summary": "טסלה סיימה את משלוח ה-Cybercab הראשון לשימוש אישי, יותר מחודש לאחר שפתחה את ההזמנות הציבוריות.",
-    "kicker": "רכבים אוטונומיים",
-    "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
-    "src": "engadget",
-    "src_name": "Engadget",
-    "lang": "en",
-    "img": "https://www.engadget.com/img/gallery/tesla-makes-its-first-cybercab-delivery-to-an-external-customer/l-intro-1798104342.jpg",
-    "credit": "Engadget",
-    "ts": "2026-12-24T09:29:46Z",
-    "score": 72
-   },
-   {
-    "id": "31ae7d911db717",
-    "title": "מיקרוסופט תביא נהג NVMe מקורי לווינדוס 11 ותשפר ביצועי כוננים SSD",
-    "summary": "אחרי הצגת הנהג בווינדוס סרוור, מיקרוסופט מביאה דרייבר NVMe מקורי לווינדוס 11, אשר בבדיקות מקדומות מראה שיפור משמעותי בביצועים והקטנת צריכת מעבד.",
-    "kicker": "חומרה",
-    "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-    "src": "tomshw",
-    "src_name": "Tom's Hardware",
-    "lang": "en",
-    "img": "https://cdn.mos.cms.futurecdn.net/gcvqJobK3ytR69aF9RYcmQ-1920-80.jpg",
-    "credit": "Tom&#039;s Hardware",
-    "ts": "2026-12-24T16:43:48Z",
-    "score": 60
-   }
-  ],
-  "il": [
-   {
-    "id": "2ac94db96587af",
-    "title": "ראש המוסד לשעבר חושף: בפעולת הביפרים, חיזבאללה הזמינה יותר מאשר יכלנו לייצר",
-    "summary": "בראיון לתוך מבחינה, ראש המוסד לשעבר דמיתרי בארנע חוזה לראשונה על פרטים של פעולת ההתפוצצות בביפרים שפגעה בחיזבאללה, וחושף כי הארגון הזמין כמויות כה גדולות שעלה קשיחות בייצור.",
-    "kicker": "",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMURra05WSk5PT05LM3ZnS2t3SFNtVXRhWU1Ib0U0TXo0LXBBLTU1NWRYR2dpT01acWsxcS15ai1Ga0p4ajlnQkJGcGVWQ1ZPeTlOMFFSX1VFTlR4dmlMR01URXlOWVlrakh6SGtpZE1JQ3FESlJKOGZpSkF5eFZteXJ5WF9ZZFdCUGFpTG1oeXh1V1hoTlR6R2hwWUhtaFVVSDljVzE0ZkpzRmU3TlM4?oc=5",
-    "src": "toi",
-    "src_name": "Times of Israel",
-    "lang": "en",
-    "img": null,
-    "credit": "Times of Israel",
-    "ts": "2026-12-24T23:21:21Z",
-    "score": 85
-   },
-   {
-    "id": "4d3d51e07a3104",
-    "title": "קזפודפרודקטס מרחיבה פעילות בתעשיות אפייה וגרעינות",
-    "summary": "חברה קזחית רחבת היד מורחבת את תיקיית הייצור שלה לשטחי גרעינות וממתקים, במהלך שנה של הרחבות בשוקי גרעינות וסחורות חקלאיות.",
-    "kicker": "דגנים",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2ZuOVRPZDZBc3M3TUgwM1c1SXkwQjN3dGhSelRaUWhhemhYVFVmRzZKYy1zNnhUWnd6VjNfSkd5cnlVNXQ0elRlTUNqUExGQS13YkNITmh5UjRnZzRHUGUzaTBMSUlNTHNFcmZLWUlSOTZreVl6UWFGbnktbVZQQTBfZlNkT2toOFAzWWpsTkE2aXBzbnRfbTFzOTFzTEF0?oc=5",
-    "src": "worldgrain",
-    "src_name": "World Grain",
-    "lang": "en",
-    "img": null,
-    "credit": "World Grain",
-    "ts": "2026-12-24T12:30:07Z",
-    "score": 50
-   },
-   {
-    "id": "1de1c85d6f10bf",
-    "title": "התאוששות היצוא של גז טבעי מנוזל במזרח התיכון תלויה בצי זקן ופגיע",
-    "summary": "התקפות על טנקרי גז טבעי מנוזל במזרח התיכון מסבכות את שיקום הייצוא מהאזור, כאשר רק מספר מוגבל של אוניות זקנות זמינות להמשך הספנות.",
-    "kicker": "ביטחון ימי",
-    "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
-    "src": "gcaptain",
-    "src_name": "gCaptain",
-    "lang": "en",
-    "img": null,
-    "credit": "gCaptain",
-    "ts": "2026-12-23T18:36:43Z",
-    "score": 75
-   },
-   {
-    "id": "18296f34131c4c",
-    "title": "ה־10 כתבות הטובות ביותר של World Grain מ־2026",
-    "summary": "סיכום שנתי של כתבות מובילות בתחום הדגנים והגרעינות מ־2026 ברחבי העולם.",
-    "kicker": "דגנים",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQmJwM2VhZFVnLVV2WDItbVZsNGR3XzV5aXBPUGg1SGU0SGR2cE5hYm1xa1JiU254WlU5Y2JjYXRUYTQ4YTc0eklhWTAyNkhxc2czNEtXcHFRQjRLdm1pZ0RrVWxvYlRpdHZlXzBNbWcwakp0bExiVXFqdDQ5dlEzNnBPazB2NHBFYjlFUTNyTU9qQQ?oc=5",
-    "src": "worldgrain",
-    "src_name": "World Grain",
-    "lang": "en",
-    "img": null,
-    "credit": "World Grain",
-    "ts": "2026-12-24T12:00:29Z",
-    "score": 45
-   },
-   {
-    "id": "1c2d23225e295f",
-    "title": "תפוקת אורז בפיליפינים צפויה לירידה",
-    "summary": "סוכנות החקלאות האמריקאית מדווחת על ירידה צפויה בתפוקת הקטנות של אורז בפיליפינים, המשפיעה על שוקי הדגנים העולמיים ומחירי התבואה.",
-    "kicker": "דגנים",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjBHdldfOG02cmJQbjRfTjRBTm9jTHF2VkI0TE5fRzJyVmJ5MTA0ZF9aYVBiMTRPR2sxeS1iUkl3dHhfRms5b1ZDREJhZHluR0ViSHY4eGFFVnpBNkQwbm5kNF83M3cwNHhTeE9qN0NHbnVsYUNLWEUwb0VpZ3hWaDlTOVNuenNrWFBNb0hR?oc=5",
-    "src": "worldgrain",
-    "src_name": "World Grain",
-    "lang": "en",
-    "img": null,
-    "credit": "World Grain",
-    "ts": "2026-12-24T11:45:52Z",
-    "score": 45
-   },
-   {
-    "id": "fd46ce9828ad85",
-    "title": "התגברות התקפות על אוניות בתעלת הפרסי מול עיראק",
-    "summary": "התקפות על טנקרי נפט וספינות גז טבעי בנמצאות בים הפרסי מתגברות, במשך ימים רצופים של פעילות עוינת נגד הספנות המסחרית בעזרת אש ודחפורים.",
-    "kicker": "ביטחון ימי",
-    "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
-    "src": "gcaptain",
-    "src_name": "gCaptain",
-    "lang": "en",
-    "img": null,
-    "credit": "gCaptain",
-    "ts": "2026-12-23T16:45:43Z",
-    "score": 72
-   },
-   {
-    "id": "54d19fd81430d8",
-    "title": "הפרעות בטרמינל הגז הטבעי המנוזל בגרמניה מתמשכות עקב מזג אוויר רע",
-    "summary": "הטרמינל Stade בגרמניה סובל מהפרעות אופרציונליות עקב תנאי מזג אוויר קשים, וההפעיל מקטין את הקיבולת והקבלות.",
-    "kicker": "אנרגיה",
-    "url": "https://www.hellenicshippingnews.com/disruptions-at-germanys-stade-lng-terminal-due-to-bad-weather-continue/",
-    "src": "hellenic",
-    "src_name": "Hellenic Shipping News",
-    "lang": "en",
-    "img": null,
-    "credit": "Hellenic Shipping News",
-    "ts": "2026-12-23T18:00:51Z",
-    "score": 60
-   },
-   {
-    "id": "10b23f4144c2f8",
-    "title": "איזנקוט הנחה: הממשל חוזר למדיניות \"על-מפלגתית\" בוושינגטון",
-    "summary": "בראיון לידיעות אחרונות, רה\"מ קרא לחזור ולקיים קשרים עם המנהיגים הדמוקרטיים בסנאט ובקונגרס, תוך שמירה גם על קשרים חזקים עם הנשיא טראמפ.",
-    "kicker": "",
-    "url": "https://www.ynet.co.il/news/article/hj4phxiwxg",
-    "src": "ynet",
-    "src_name": "ynet",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/24/rysSgGs11Xg/rysSgGs11Xg_0_0_850_479_0_medium.jpg",
-    "credit": "ynet",
-    "ts": "2026-12-24T22:33:55Z",
-    "score": 75
-   },
-   {
-    "id": "1afd82afefd5cb",
-    "title": "דלקים ביולוגיים לספנות: כלי כלכלי חדש לבעלי אוניות?",
-    "summary": "כשהתקנות ימיות מתחזקות וההפרש במחיר בין דלקים קונוונציונליים לביולוגיים מצטמצם, בעלי אוניות שוקלים כעת דלקים ירוקים לא רק מחובת סביבה אלא גם כרווח כלכלי.",
-    "kicker": "ספנות",
-    "url": "https://www.hellenicshippingnews.com/can-biofuels-now-save-shipowners-money/",
-    "src": "hellenic",
-    "src_name": "Hellenic Shipping News",
-    "lang": "en",
-    "img": null,
-    "credit": "Hellenic Shipping News",
-    "ts": "2026-12-23T22:00:57Z",
-    "score": 50
-   },
-   {
-    "id": "bd0133b6cb410d",
-    "title": "וודסייד משלחת את הטעינה הראשונה של גז טבעי מנוזל מפרויקט סקארבורו ליפן",
-    "summary": "חברת וודסייד של אוסטרליה משלחת את המשלוח הראשון של גז טבעי מנוזל מפרויקט בהשקעה של 12.5 מיליארד דולר, ומספקת מקור חדש של אספקה עמיד בעולם.",
-    "kicker": "ספנות",
-    "url": "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan/",
-    "src": "gcaptain",
-    "src_name": "gCaptain",
-    "lang": "en",
-    "img": null,
-    "credit": "gCaptain",
-    "ts": "2026-12-23T16:38:02Z",
-    "score": 58
-   },
-   {
-    "id": "bb6e65a2d01edf",
-    "title": "הודו מקדמת חמישה אשכולות סירוז ענק בהשקעה של 10 מיליארד דולר",
-    "summary": "הודו מקדמת פרויקט להקמת חמישה אשכולות בנייה אוניות גדולים לאורך קו החוף שלה, במטרה להפוך למעצמה עולמית בתחום ודחוק לחברות אחרות.",
-    "kicker": "ספנות",
-    "url": "https://gcaptain.com/india-advances-five-mega-shipbuilding-clusters-in-10-billion-industrial-push/",
-    "src": "gcaptain",
-    "src_name": "gCaptain",
-    "lang": "en",
-    "img": null,
-    "credit": "gCaptain",
-    "ts": "2026-12-23T16:28:08Z",
-    "score": 55
-   },
-   {
-    "id": "ce4e77c883c12d",
-    "title": "ג׳יברלטר: רמת שיא בהנעות דלק בנובמבר מאז 2017",
-    "summary": "נמל ג׳יברלטר רשם 502 קריאות הנעה במחודש נובמבר, בעלייה של 4% מהשנה שעברה וברמה הגבוהה ביותר לחודש זה מתשע שנים. התנועה מעידה על התאוששות בנתיבי הובלה בים התיכון.",
-    "kicker": "ספנות",
-    "url": "https://www.hellenicshippingnews.com/gibraltar-sees-busiest-november-for-bunker-calls-since-2017/",
-    "src": "hsn-ports",
-    "src_name": "Hellenic · נמלים",
-    "lang": "en",
-    "img": null,
-    "credit": "Hellenic · נמלים",
-    "ts": "2026-12-23T22:00:33Z",
-    "score": 35
-   }
-  ],
-  "film": [
-   {
-    "id": "ce1f23385cfa3e",
-    "title": "קלינט איסטווד הלך לעולמו בגיל 96, להשאיר מורשת קולנועית עצומה",
-    "summary": "אגדת הקולנוע קלינט איסטווד נפטר בגיל 96, לאחר שייצר קלאסיקות רבות כשחקן ובמאי.",
-    "kicker": "קולנוע",
-    "url": "https://www.newsweek.com/entertainment/clint-eastwood-movies-8-classics-streaming-right-now-12872496",
-    "src": "newsweek",
-    "src_name": "Newsweek",
-    "lang": "en",
-    "img": null,
-    "credit": "Newsweek",
-    "ts": "2026-12-25T03:13:48Z",
-    "score": 70
-   },
-   {
-    "id": "bff44528dbd089",
-    "title": "אלי סטין: השחרור אחרי השתיקה",
-    "summary": "ראיון עם השחקנית אלי סטין על חוויותיה, שחרור כבוש וסדרתה החדשה במועצה הישראלית, שבה היא מאפשרת לעצמה דברים שהיא לא הרשתה לעצמה בעבר.",
-    "kicker": "סלבס",
-    "url": "https://www.ynet.co.il/entertainment/article/yokra14998012",
-    "src": "ynet-cult",
-    "src_name": "ynet תרבות",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/SkAfKoB117l/SkAfKoB117l_0_0_1920_1080_0_medium.jpg",
-    "credit": "ynet תרבות",
-    "ts": "2026-12-24T22:00:00Z",
-    "score": 72
-   },
-   {
-    "id": "169d0f9b70509b",
-    "title": "סיכום שנת התרבות: 2024 היתה שנה היסטורית",
-    "summary": "סקירה של אירועי התרבות החשובים של 2024, מ'האודיסיאה' דרך GTA6 ועד להופעות של מדונה וטיילור סוויפט.",
-    "kicker": "תרבות",
-    "url": "https://www.ynet.co.il/entertainment/article/yokra14993757",
-    "src": "ynet-cult",
-    "src_name": "ynet תרבות",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/15/HyS9WBUKzg/HyS9WBUKzg_0_0_850_479_0_medium.jpg",
-    "credit": "ynet תרבות",
-    "ts": "2026-12-24T22:00:00Z",
-    "score": 70
-   },
-   {
-    "id": "9dc0178a6e2f14",
-    "title": "עמיה ליבליך: הפסיכולוגית שטיפלה בחברה הישראלית",
-    "summary": "ראיון עם החוקרת עמיה ליבליך בגיל 87, על עבודתה על טראומה וגבורה בחברה הישראלית לאורך עשרות שנים, וכיצד הוא שונה לאחר 7 באוקטובר.",
-    "kicker": "תרבות",
-    "url": "https://www.ynet.co.il/entertainment/article/yokra14995911",
-    "src": "ynet-cult",
-    "src_name": "ynet תרבות",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/Sy3vijHWXg/Sy3vijHWXg_478_187_917_516_0_medium.jpg",
-    "credit": "ynet תרבות",
-    "ts": "2026-12-24T22:00:00Z",
-    "score": 68
-   },
-   {
-    "id": "3aba91d29bdf99",
-    "title": "מיכאל מושונוב: מגידי גוב לסרט חדש",
-    "summary": "הסיפור של מיכאל מושונוב, בן הזוג של מונה וסנדרה, על עבודתו בסרט 'ואהבתְ' ועל צעדיו לעזוב את הצל של הוריו הפורחים.",
-    "kicker": "סינמה",
-    "url": "https://www.ynet.co.il/entertainment/article/yokra14996788",
-    "src": "ynet-cult",
-    "src_name": "ynet תרבות",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/SJzmKd8WXe/SJzmKd8WXe_0_0_1920_1080_0_medium.jpg",
-    "credit": "ynet תרבות",
-    "ts": "2026-12-24T22:00:00Z",
-    "score": 65
-   },
-   {
-    "id": "cac01bdfdba5d1",
-    "title": "'Harry Potter' כובש את HBO Max עם תכונות וחוויות חדשות",
-    "summary": "ב־110 טריטוריות בעולם, HBO Max הגדירה עדכון קנוני להכנסת הסדרה החדשה של 'הארי פוטר' בהשקעה של 200 מיליון דולר, עם ממשקים בנושא הוגוורטס וצליל מגי.",
-    "kicker": "בידור",
-    "url": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/",
-    "src": "variety",
-    "src_name": "Variety",
-    "lang": "en",
-    "img": "https://variety.com/wp-content/uploads/2026/12/HarryPotter-alastair-stout-dominic-mclaughlin-Christmas.jpg",
-    "credit": "Variety",
-    "ts": "2026-12-24T20:15:00Z",
-    "score": 65
-   },
-   {
-    "id": "b8b12280d9d603",
-    "title": "אלדד קובלנץ: מרדיו לשיפור מערכת החינוך",
-    "summary": "הממונה החדש על חינוך, אלדד קובלנץ, שעיצב את תעשיית הרדיו הישראלית, מתכוננת להטביע חותם על מערכת החינוך בתקופה מתוחה.",
-    "kicker": "מדיה",
-    "url": "https://www.ynet.co.il/entertainment/article/yokra14997248",
-    "src": "ynet-cult",
-    "src_name": "ynet תרבות",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/BJg2mi00Lb7l/BJg2mi00Lb7l_0_0_1920_1080_0_medium.jpg",
-    "credit": "ynet תרבות",
-    "ts": "2026-12-24T22:00:00Z",
-    "score": 62
-   },
-   {
-    "id": "9b74ecc7daffe9",
-    "title": "סדרה חדשה של ״הרי פוטר״ בטלוויזיה: מתי איפה לצפות",
-    "summary": "הטלוויזיה מעבידה מסדרה טלוויזיונית המבוססת על הספר הראשון של ״הרי פוטר״ וסדרת הספרים.",
-    "kicker": "סדרות",
-    "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
-    "src": "thr",
-    "src_name": "The Hollywood Reporter",
-    "lang": "en",
-    "img": null,
-    "credit": "The Hollywood Reporter",
-    "ts": "2026-12-25T02:56:45Z",
-    "score": 60
-   },
-   {
-    "id": "2982bf699bd828",
-    "title": "'Emily in Paris': קונים נפרדים מסרט הקפיטליזם האחרון של נטפליקס",
-    "summary": "ביקורת על העונה הסופית של 'Emily in Paris' שהסתיימה בנטפליקס, המנתחת כיצד הסדרה משקפת את הנפילה של החלום האמריקאי.",
-    "kicker": "סדרות",
-    "url": "https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/",
-    "src": "variety",
-    "src_name": "Variety",
-    "lang": "en",
-    "img": "https://variety.com/wp-content/uploads/2026/12/EIP_Unit_03467R.jpg",
-    "credit": "Variety",
-    "ts": "2026-12-24T23:00:00Z",
-    "score": 60
-   },
-   {
-    "id": "f42ab6df321f49",
-    "title": "שירת ההצלה",
-    "summary": "דיון על כוח השירה להשפיע על הנפש והחברה בתקופות של קיטוב עמוק וסכסוך.",
-    "kicker": "מוזיקה",
-    "url": "https://www.ynet.co.il/entertainment/article/yokra14998496",
-    "src": "ynet-cult",
-    "src_name": "ynet תרבות",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/04/10/BJdY1hkNxC/BJdY1hkNxC_0_0_1920_1080_0_medium.jpg",
-    "credit": "ynet תרבות",
-    "ts": "2026-12-24T22:00:00Z",
-    "score": 60
-   },
-   {
-    "id": "e72b5001c56238",
-    "title": "חמש סדרות ואנימציה שצפויות להציץ בשנת 2027",
-    "summary": "2027 מבטיחה להיות שנה חזקה בעולם האנימציה עם כמה כותרות ידועות וארוכות שיעלו למסך, לצד יצירות מקוריות של במאים מדורגים.",
-    "kicker": "אנימציה",
-    "url": "https://deadline.com/2026/12/anime-movies-tv-series-to-watch-2027-1237255529/",
-    "src": "deadline",
-    "src_name": "Deadline",
-    "lang": "en",
-    "img": "https://deadline.com/wp-content/uploads/2026/12/Anime.jpg",
-    "credit": "Deadline",
-    "ts": "2026-12-25T01:00:00Z",
-    "score": 55
-   },
-   {
-    "id": "3c6bfdbad2fc4d",
-    "title": "סרטים על בסיס ספרים ב-2027: דיון על דיון",
-    "summary": "מדריך לסרטים המבוססים על ספרים שיוצאים ב-2027, כולל הצעד השלישי של דיוני ודנים אחרים מאת סוזן קולינס.",
-    "kicker": "קולנוע",
-    "url": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
-    "src": "deadline",
-    "src_name": "Deadline",
-    "lang": "en",
-    "img": "https://deadline.com/wp-content/uploads/2026/12/Book-Adaptations-2027-Children-Blood-Bone-Nightingale.jpg",
-    "credit": "Deadline",
-    "ts": "2026-12-24T21:45:21Z",
-    "score": 60
-   },
-   {
-    "id": "2ee85173ff39eb",
-    "title": "סדרות חדשות על בסיס ספרים מובילים ב-2027",
-    "summary": "דוח על סדרות טלוויזיה המבוססות על ספרים שיושקו ב-2027, כולל עונה שלישית של 'מקסטון הול' וסדרות חדשות של קלאסיקות.",
-    "kicker": "טלוויזיה",
-    "url": "https://deadline.com/feature/tv-show-based-on-books-this-year-1236035246/",
-    "src": "deadline",
-    "src_name": "Deadline",
-    "lang": "en",
-    "img": "https://deadline.com/wp-content/uploads/2026/12/TV-Book-Adaptations.jpg",
-    "credit": "Deadline",
-    "ts": "2026-12-24T21:45:30Z",
-    "score": 58
-   },
-   {
-    "id": "1223e7ed4e2586",
-    "title": "הטריו החדש של 'הארי פוטר' מתכינים להדהים",
-    "summary": "השחקנים החדשים שיגלמו את הארי, רון והרמיוני בהפקה הקינמטית החדשה משתפים על הלחץ, יום הצילום האהוב עליהם וביתם בהוגוורטס.",
-    "kicker": "קולנוע",
-    "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-actors-interview-tv-series-dominic-mclaughlin-1236778255/",
-    "src": "thr",
-    "src_name": "The Hollywood Reporter",
-    "lang": "en",
-    "img": null,
-    "credit": "The Hollywood Reporter",
-    "ts": "2026-12-24T16:37:09Z",
-    "score": 70
-   }
-  ],
-  "il": [
-   {
-    "id": "4de4a248ce6db3",
-    "title": "הפערים בין מזכר ההבנות של עזה להצהרות נתניהו - והכעס בארה״ב",
-    "summary": "בכירים אמריקנים חושפים פערים בין מזכר הבנות שנחתם בין נתניהו לטראמפ לשנה עברה להצהרות של נתניהו, וטוענים שהוא מנסה לערער את מעמדו של ראש המודיעין.",
-    "kicker": "דיפלומטיה",
-    "url": "https://www.ynet.co.il/news/article/yokra15001761",
-    "src": "ynet",
-    "src_name": "ynet",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/06/10/ryS19l8mxe/ryS19l8mxe_0_0_850_479_0_medium.jpg",
-    "credit": "ynet",
-    "ts": "2026-12-25T01:08:11Z",
-    "score": 85
-   },
-   {
-    "id": "649eb209356951",
-    "title": "איזנקוט הורס אבל מנוהל בקואליציה עם רע״מ",
-    "summary": "ראש הממשלה משדר שלא יחתום הסכם רשמי עם רע״מ כדי להימנע מביקורת ציבורית, אך בפועל הרשימה משתתפת בהצבעות וקובעת מדיניות של הממשלה.",
-    "kicker": "קואליציה",
-    "url": "https://www.ynet.co.il/news/article/yokra15001768",
-    "src": "ynet",
-    "src_name": "ynet",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/B1J5Lxwl7e/B1J5Lxwl7e_0_0_850_479_0_medium.jpg",
-    "credit": "ynet",
-    "ts": "2026-12-25T03:27:52Z",
-    "score": 75
-   },
-   {
-    "id": "2ac94db96587af",
-    "title": "ראש המוסד לשעבר חושף: בפעולת הביפרים, חיזבאללה הזמינה יותר מאשר הספקנו",
-    "summary": "ראש המוסד לשעבר יוסי כהן חקר את פעולת הביפרים המתפוצצים נגד חיזבאללה, וגילה כי הארגון הטרור הזמין כמויות כל כך גדולות של ההתקנים שהמטמונים לא הספיקו לייצור.",
-    "kicker": "ביטחון",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMURra05WSk5PT05LM3ZnS2t3SFNtVXRhWU1Ib0U0TXo0LXBBLTU1NWRYR2dpT01acWsxcS15ai1Ga0p4ajlnQkJGcGVWQ1ZPeTlOMFFSX1VFTlR4dmlMR01URXlOWVlrakh6SGtpZE1JQ3FESlJKOGZpSkF5eFZteXJ5WF9ZZFdCUGFpTG1oeXh1V1hoTlR6R2hwWUhtaFVVSDljVzE0ZkpzRmU3TlM4?oc=5",
-    "src": "toi",
-    "src_name": "Times of Israel",
-    "lang": "en",
-    "img": null,
-    "credit": "Times of Israel",
-    "ts": "2026-12-24T23:21:21Z",
-    "score": 85
-   },
-   {
-    "id": "46fb9acb0e3767",
-    "title": "נערי מחאה צעירים לא מפחדים מהשוטרים: חקר האלימות בתא",
-    "summary": "חצי מהעצורים בהמהומות בתל אביב הם בני נוער, חלקם משתתפים בהפגנות ממוסווה וממוארגנים דרך קבוצות וואטסאפ לפעולות אלימות.",
-    "kicker": "אלימות",
-    "url": "https://www.ynet.co.il/news/article/yokra15001345",
-    "src": "ynet",
-    "src_name": "ynet",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/S18A19N117g/S18A19N117g_0_80_3000_1688_0_medium.jpg",
-    "credit": "ynet",
-    "ts": "2026-12-25T02:42:21Z",
-    "score": 72
-   },
-   {
-    "id": "10b23f4144c2f8",
-    "title": "אייזנקוט הנחה: חוזרים למדיניות 'על-מפלגתית' בוושינגטון",
-    "summary": "ראש הממשלה יזום שיחות ראשונות עם מנהיגי הדמוקרטים בסנאט וקונגרס, וברמז שיחזור להידברות עם כל הצדדים פוליטיים לצד היחסים עם טראמפ.",
-    "kicker": "דיפלומטיה",
-    "url": "https://www.ynet.co.il/news/article/hj4phxiwxg",
-    "src": "ynet",
-    "src_name": "ynet",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/24/rysSgGs11Xg/rysSgGs11Xg_0_0_850_479_0_medium.jpg",
-    "credit": "ynet",
-    "ts": "2026-12-24T22:33:55Z",
-    "score": 75
-   },
-   {
-    "id": "c5a58609e29a36",
-    "title": "13 מעוכלים בהתפרעות ימני בירושלים לאחר התקפות על שוטרים ועיתונאים",
-    "summary": "13 אנשים נעכלו לאחר התפרעויות של הפגנות ימניות בירושלים שבהן תוקפים התקיפו שוטרים ועיתונאים.",
-    "kicker": "ביטחון",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU1lMMllVamZYeGM5WkVmZWRYRFl2Wk5lN2s2cF9aV0U5Z0pLMVJ6MmFjd09oTVRRNDJVakFtRk0xWllHZXBTNnVmZFlDMkZZY25pMlE2OVF6NTd1S2hjMUhrRUV3RWg0VDZNVDFsQVFwcm9kN3N3R0E4TWRpb3JOaGhaU21OcGl5eGoxU2REZV9rNXBvcjZsUjdJLWlrTmFScDZueHBPRnZaX1Nqak1iOUJnQXU?oc=5",
-    "src": "toi",
-    "src_name": "Times of Israel",
-    "lang": "en",
-    "img": null,
-    "credit": "Times of Israel",
-    "ts": "2026-12-25T00:29:56Z",
-    "score": 75
-   },
-   {
-    "id": "19a396bee5a212",
-    "title": "כלואים בלופ",
-    "summary": "הערכה על כיצד לשבור מעגלי עימות וקיטוב בחברה הישראלית, במיוחד בהקשר של קורבנות וזיכרון.",
-    "kicker": "ביטחון",
-    "url": "https://www.ynet.co.il/news/article/yokra14996980",
-    "src": "ynet",
-    "src_name": "ynet",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/12/15/BJvCJA6zWg/BJvCJA6zWg_0_0_1920_1080_0_medium.jpg",
-    "credit": "ynet",
-    "ts": "2026-12-24T22:00:00Z",
-    "score": 72
-   },
-   {
-    "id": "67bc811c9a9f9d",
-    "title": "\"חבר'ה איילון שרוף, שימו לייקים\": כך הפכו הלייבים ברשתות למנוע של אלימות",
-    "summary": "צעירים תיעדו ברגע אמת מעשי אלימות בתיכניון ובפרסמו בטיקטוק בנסיון לצבור לייקים ועוקבים. מומחים מתריעים שרשתות חברתיות כמו טיקטוק לא רק משקפות אלימות אלא גם מעודדות אותה דרך התגמול בהצפות וקידום.",
-    "kicker": "אלימות בחברתיות",
-    "url": "https://www.ynet.co.il/news/article/yokra15001359",
-    "src": "ynet",
-    "src_name": "ynet",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/24/B1avAliWXg/B1avAliWXg_0_0_674_380_0_medium.jpg",
-    "credit": "ynet",
-    "ts": "2026-12-25T01:44:43Z",
-    "score": 65
-   },
-   {
-    "id": "b6a1dfd2258235",
-    "title": "מטפלת חטופה מביתה לחטיפה ביער: \"עברתי 12 שעות של גיהינום\"",
-    "summary": "שישה בני משפחה מואשמים בחטיפת מטפלת סיעודית, העברתה דרך התעללויות ביער, וגזל בביתה; המטפלת: \"בנס נשארתי בחיים\".",
-    "kicker": "פשע",
-    "url": "https://www.ynet.co.il/news/article/s1p1vifbxe",
-    "src": "ynet",
-    "src_name": "ynet",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/24/B1J13Oc11Qe/B1J13Oc11Qe_0_0_850_479_0_medium.jpg",
-    "credit": "ynet",
-    "ts": "2026-12-24T22:01:00Z",
-    "score": 70
-   },
-   {
-    "id": "d6e95bbfeacae2",
-    "title": "האם לבנון בדרך למלחמת אזרחים נוספת?",
-    "summary": "דוח על המצב בלבנון לאחר התחזוקת חיזבאללה, כולל התגובה של האוכלוסייה ודאגות לתנאים פנימיים ויציבות פוליטית.",
-    "kicker": "ביטחון",
-    "url": "https://www.ynet.co.il/news/article/yokra14996910",
-    "src": "ynet",
-    "src_name": "ynet",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/rkQptJDZml/rkQptJDZml_0_0_1920_1080_0_medium.jpg",
-    "credit": "ynet",
-    "ts": "2026-12-24T22:00:00Z",
-    "score": 68
-   },
-   {
-    "id": "da92f3565312e0",
-    "title": "נער הרוג בקריית אתא לאחר פגיעת רכב בנערים על קורקינטים",
-    "summary": "הרוג ומספר פצועים קשים בתאונה בעיר, בעקבות פגיעת רכב בנערים על קורקינטים ואופניים; המשטרה עצרה שלושה חשודים.",
-    "kicker": "בטיחות",
-    "url": "https://www.ynet.co.il/news/article/syodj11o11ml",
-    "src": "ynet",
-    "src_name": "ynet",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/24/S1Z11ZboWXx/S1Z11ZboWXx_198_0_1050_591_0_medium.jpg",
-    "credit": "ynet",
-    "ts": "2026-12-24T22:23:19Z",
-    "score": 65
-   },
-   {
-    "id": "81bef4ebef08e9",
-    "title": "מילון קפלן 2.0",
-    "summary": "ניתוח של מושגים חדשים שהובילו למחאת הימין בישראל, וההגדרות שלהם בהקשר המדיני והחברתי הישראלי.",
-    "kicker": "פוליטיקה",
-    "url": "https://www.ynet.co.il/news/article/yokra14998560",
-    "src": "ynet",
-    "src_name": "ynet",
-    "lang": "he",
-    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/04/17/HJNZH4TxC/HJNZH4TxC_0_0_1920_1080_0_medium.jpg",
-    "credit": "ynet",
-    "ts": "2026-12-24T22:00:00Z",
-    "score": 65
-   },
-   {
-    "id": "608a1b344a7fec",
-    "title": "אייזנקוט יעדכן נתניהו על מפגש טראמפ לאחר שחקר מה הסכום לסיום סיוע אמריקאי",
-    "summary": "ראש הממשלה לשעבר מתכנן לשיתף את נתניהו בפרטי פגישתו עם טראמפ. אייזנקוט הביע רצון לברר האם הוסכם על הפסקת הסיוע האמריקאי לישראל.",
-    "kicker": "דיפלומטיה",
-    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZllveXR1Z0ZOLXQwME5WelhZZ0djVW9IY3JURTNndGQxM0Q0SW1OZjRPOEwybl9WRWtGQXBHakR4d0N5RU1YeUEwRTZjakFjVmZYdjYtNWZSa0pIWkttaVdpYkdxWGdEZUsyYXpEbDZ3Rml3UWItM1F5Vl9RaklwWEk5ZkhsdFRyVE1JVnZVb0tuT05OTGc4eThKUUVaRVJndFA0TkxldlVYN3VMWGl5dWFxNnJJZ1dkN1dnMXZzLUQxbHgzb0M4NERQYlJZMEREbFgxOXJ5OXVHeEVsVW1mcE14LVVWc203LXNoTW4xc09HU1NHMVIzNkU4QlUwbGxFRHhmVXAzTkhuU25B?oc=5",
-    "src": "toi",
-    "src_name": "Times of Israel",
-    "lang": "en",
-    "img": null,
-    "credit": "Times of Israel",
-    "ts": "2026-12-24T15:49:56Z",
-    "score": 78
-   },
-   {
-    "id": "89483181e42b9d",
-    "title": "נער בן 12 נהרג מפגיעת רכב בקריית אתא, 5 נערים נפצעו",
-    "summary": "נער בן 12 נהרג וחמישה נערים נוספים נפצעו לאחר שרכב פרטי פגע ברוכבי קורקינטים בקריית אתא; שלושה חשודים נעצרו.",
-    "kicker": "אונסים",
-    "url": "https://www.walla.co.il/news/israel/383967713",
-    "src": "walla",
-    "src_name": "וואלה",
-    "lang": "he",
-    "img": null,
-    "credit": "וואלה",
-    "ts": "2026-12-24T20:39:46Z",
-    "score": 70
-   }
-  ],
   "ai": [
+   {
+    "id": "ea7ff3463212dc",
+    "title": "ממציא הקפצ'ה הישראלי ממציא אותה מחדש: \"בעוד חמש שנים מעט אתרים יהיו לבני אדם\"",
+    "summary": "ממציא מנגנוני הקפצ'ה מעדכן את הטכנולוגיה מול עלייתם של מודלי בינה מלאכותית מתקדמים, ומזהיר שתוך שנים מעטות רוב האתרים יהיו מדורגים רק לסוכנים ולא לבני אדם.",
+    "kicker": "בינה מלאכותית",
+    "url": "https://www.geektime.co.il/israeli-captcha-inventor-returns-with-alignment-captcha/",
+    "src": "geektime",
+    "src_name": "גיקטיים",
+    "lang": "he",
+    "img": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/CAPTCHA-GEEKTIME-1024x768.jpeg",
+    "credit": "גיקטיים",
+    "ts": "2026-12-25T09:35:59Z",
+    "score": 75
+   },
+   {
+    "id": "892c8983d63018",
+    "title": "עם עלייה של 750%: מודרנה כבשה את וול סטריט השנה",
+    "summary": "בשנת הבינה המלאכותית, יצרנית חיסוני קורונה מודרנה הופיעה בראש טבלת ההשקעות של S&P 500 בהבדל משמעותי, בזכות ריבאונד מרשים שנחזר לעבודה על טכנולוגיה מRNA חדשה.",
+    "kicker": "מודלים",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001569035#utm_source=RSS",
+    "src": "globes",
+    "src_name": "גלובס",
+    "lang": "he",
+    "img": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1681822898/direct/shutterstock_2101880653_ogfxtt.jpg",
+    "credit": "גלובס",
+    "ts": "2026-12-25T05:15:00Z",
+    "score": 75
+   },
    {
     "id": "8309cc0a99beca",
     "title": "שפע שבבי Nvidia AI בעקבות הגבלות ממשלתיות חדשות",
@@ -823,6 +87,20 @@
     "score": 75
    },
    {
+    "id": "06fe0e7293b20b",
+    "title": "אבטחת אייג'נטים: האתגר החדש של בינה מלאכותית",
+    "summary": "כשארגונים מריצים אייג'נטים בפרודקשן עם גישה ל־LLM וכלים כמו מאגרי נתונים ודואר, אבטחתם הופכת לאתגר משמעותי: אייג'נטים מקבלים החלטות בזמן ריצה על קלט שלא מוגן במלואו, ופרומפט שהתוקל בדוקומנט יכול להיות מסוכן.",
+    "kicker": "אבטחת AI",
+    "url": "https://www.geektime.co.il/securing-undiscovered-ai-agents/",
+    "src": "geektime",
+    "src_name": "גיקטיים",
+    "lang": "he",
+    "img": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/14-1024x576.jpg",
+    "credit": "גיקטיים",
+    "ts": "2026-12-24T10:24:24Z",
+    "score": 75
+   },
+   {
     "id": "0da3818c0a13d2",
     "title": "אם SpaceX תשיק מיליון מרכזי נתונים של AI, השמיים יישתנו",
     "summary": "התוכנية של SpaceX להשקת מיליון מרכזי נתונים לבינה מלאכותית בחלל עלולה לפגוע משמעותית בתצפיות אסטרונומיות, בנוסף ל־17,000 לוויינים שכבר בחלל.",
@@ -835,6 +113,20 @@
     "credit": "NPR",
     "ts": "2026-12-24T10:01:00Z",
     "score": 75
+   },
+   {
+    "id": "8af25dd9dabf80",
+    "title": "שני ישראלים טוענים: מיוז מיזג על דעת עצמו את החשבונות שלנו",
+    "summary": "סוכן ה־AI של מטא (Muse) שהושק לאחרונה בישראל גרם לבעיות למשתמשים שלו, שטוענים שהוא מזג חשבונות ללא הרשאה. התקרית מעלית שאלות על בקרה וביטחון בשימוש בחכמים עצמיים.",
+    "kicker": "AI",
+    "url": "https://www.geektime.co.il/two-israelis-share-one-muse-agent/",
+    "src": "geektime",
+    "src_name": "גיקטיים",
+    "lang": "he",
+    "img": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/Muse-in-Tel-Aviv-1024x576.jpg",
+    "credit": "גיקטיים",
+    "ts": "2026-12-24T14:35:55Z",
+    "score": 65
    },
    {
     "id": "537d99a7ab7a26",
@@ -893,20 +185,6 @@
     "score": 65
    },
    {
-    "id": "5e98364c760f8f",
-    "title": "אבטחת סוכנים בבינה מלאכותית: האתגר החדש",
-    "summary": "כתבה על אתגרי האבטחה של סוכני AI שלא זוהו מראש, בעקבות התפתחותם הבלתי צפויה של מערכות אוטונומיות.",
-    "kicker": "AI",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41M0x3TkptZmwycHpjendnOWM3S0pVaHhfS1BXbXBfMG9xalE1WThrc1FoODBVWFd2eFk4N3BqWmRfVUhTS0pFZG1hb2c0a0lCbXl1RkFXTmRxTTVZSXFsbDhKU3pRVUY2Z0xZ?oc=5",
-    "src": "geektime",
-    "src_name": "גיקטיים",
-    "lang": "he",
-    "img": null,
-    "credit": "גיקטיים",
-    "ts": "2026-12-24T11:14:50Z",
-    "score": 70
-   },
-   {
     "id": "45a6c74d5cf056",
     "title": "סם אלטמן דוגל ברגולציה על AI – בתנאי שהוא יקבע את הכללים",
     "summary": "מנכ\"ל OpenAI סם אלטמן קורא לרגולציה על בינה מלאכותית, אך עם דרישה שלו ולחברותיו יהיה תפקיד מכריע בקביעת התקנים.",
@@ -919,48 +197,658 @@
     "credit": "כלכליסט",
     "ts": "2026-12-24T07:52:00Z",
     "score": 75
+   }
+  ],
+  "film": [
+   {
+    "id": "342a0084808314",
+    "title": "הארי פוטר חוזר: HBO משדרגת את הקלאסיקה עם סצנות חדשות",
+    "summary": "הסדרה החדשה של HBO למוזיאון הווריות מציגה סצנות חדשות ופרטים מעמיקים על חיי הדמויות, ומספקת חוויה מעודכנת לעשרות מיליוני חובבי הסדרה.",
+    "kicker": "קולנוע וטלוויזיה",
+    "url": "https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/",
+    "src": "variety",
+    "src_name": "Variety",
+    "lang": "en",
+    "img": "https://variety.com/wp-content/uploads/2026/12/dominic-mclaughlin.jpg",
+    "credit": "Variety",
+    "ts": "2026-12-25T11:00:00Z",
+    "score": 75
    },
    {
-    "id": "20179f173ac15e",
-    "title": "סוכן AI איחד בטעות חשבונות של שני ישראלים לאדם אחד",
-    "summary": "מערכת AI בשם מיוז פגמה ביצירת בחשבון משותף של שני ישראלים שהגישו כתבי התחייבות נפרדים.",
-    "kicker": "מודלים",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tYWsxMGpYVTMweVcwZDVYRFVqb1Bid08yVzkyQUdsb0xjY195NVp0RWQ4dmx2SC05aW93RlU2Z2RTRzc3WmN4R0NGLTFyVDZUdVJYNU9QOFBVSWUxVHFoRlJkWC1yTlQ2a1ln?oc=5",
+    "id": "7a050735c56289",
+    "title": "הנוקמים החדש שובר שיאים, אבל מארוול מתמודדת עם משבר עמוק",
+    "summary": "סרטו החדש של מארוול הגביע כמעט מיליארד דולר בסוף השבוע הראשון, אך מאחורי ההצלחה מסתתרת משברה של הסטודיו לאחר שנים של כשלונות יצירתיים ודיוק קהל.",
+    "kicker": "קולנוע",
+    "url": "https://www.ynet.co.il/entertainment/article/h1wvmp5z7x",
+    "src": "ynet-cult",
+    "src_name": "ynet תרבות",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/HkNLJ7Ybmg/HkNLJ7Ybmg_522_0_2237_1260_0_medium.jpg",
+    "credit": "ynet תרבות",
+    "ts": "2026-12-25T06:00:00Z",
+    "score": 70
+   },
+   {
+    "id": "3ec6cc11d65d26",
+    "title": "הארי פוטר והאבן הפילוסופית — סקירה: מלא התרגשות קסומה",
+    "summary": "HBO משדרת עיבוד טלוויזיוני של סרט הבכורה בסדרת הארי פוטר של ג'יי קיי רולינג, עם שחקן חדש בתפקיד הקוסם הצעיר שמקבל הערכות על ביצועים טבעיים וכריזמטיים.",
+    "kicker": "קולנוע",
+    "url": "https://www.thetimes.com/culture/tv-radio/article/harry-potter-and-the-philosophers-stone-review-hbo-58qb9fskh",
+    "src": "thetimes",
+    "src_name": "The Times",
+    "lang": "en",
+    "img": null,
+    "credit": "The Times",
+    "ts": "2026-12-25T11:24:24Z",
+    "score": 65
+   },
+   {
+    "id": "870d41cc618a6e",
+    "title": "מילי אביטל: \"הייתי בהלם. הסוכן שלי אמר: אני לא יכול למכור אותך כי את ישראלית\"",
+    "summary": "השחקנית מילי אביטל מספרת על קריירה בינלאומית שעצרה בחרטה, על אנטישמיות בהוליווד, בחירתה להתמקד בחיים אישיים, וזכרו של במאי ניצן גלעדי בעת השקה סרטו האחרון.",
+    "kicker": "קולנוע",
+    "url": "https://www.ynet.co.il/entertainment/article/rkcudtt11xe",
+    "src": "ynet-cult",
+    "src_name": "ynet תרבות",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/24/ByTrlDcWml/ByTrlDcWml_446_70_961_541_0_medium.jpg",
+    "credit": "ynet תרבות",
+    "ts": "2026-12-25T04:00:00Z",
+    "score": 70
+   },
+   {
+    "id": "9015c125637ec3",
+    "title": "\"One-Punch Man\" עונה 3 חלק 2 מקבל בתים בינלאומיים ב-9 בינואר",
+    "summary": "האנימה One-Punch Man מגיעה בו-בזמנית ליפן וברחבי העולם דרך Crunchyroll, Disney+, Hulu ו-Netflix ב-9 בינואר.",
+    "kicker": "אנימה",
+    "url": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/",
+    "src": "variety",
+    "src_name": "Variety",
+    "lang": "en",
+    "img": "https://variety.com/wp-content/uploads/2026/12/One-Punch-Man.jpg",
+    "credit": "Variety",
+    "ts": "2026-12-25T09:00:00Z",
+    "score": 60
+   },
+   {
+    "id": "276dfa0366469e",
+    "title": "דבי ריינולדס וקארי פישר: אם ובת שהפכו את אגדות הקולנוע לחומר של סיפורים אישיים",
+    "summary": "הסיפור של כוכבת \"שיר אשיר בגשם\" דבי ריינולדס ובתה קארי פישר (הנסיכה ליאה) חושף יחסים מורכבים, בגידות, התמכרויות וכישלונות זוגיים שעלו לעיתונות רק לאחר מותיהן ברווח ימים.",
+    "kicker": "קולנוע",
+    "url": "https://www.ynet.co.il/entertainment/article/rj00ywmkbmx",
+    "src": "ynet-cult",
+    "src_name": "ynet תרבות",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/r1xksLLbQe/r1xksLLbQe_166_76_2484_1399_0_medium.jpg",
+    "credit": "ynet תרבות",
+    "ts": "2026-12-25T04:00:00Z",
+    "score": 65
+   },
+   {
+    "id": "ce1f23385cfa3e",
+    "title": "קלינט איסטווד הלך לעולמו בגיל 96, להשאיר מורשת קולנועית עצומה",
+    "summary": "אגדת הקולנוע קלינט איסטווד נפטר בגיל 96, לאחר שייצר קלאסיקות רבות כשחקן ובמאי.",
+    "kicker": "קולנוע",
+    "url": "https://www.newsweek.com/entertainment/clint-eastwood-movies-8-classics-streaming-right-now-12872496",
+    "src": "newsweek",
+    "src_name": "Newsweek",
+    "lang": "en",
+    "img": null,
+    "credit": "Newsweek",
+    "ts": "2026-12-25T03:13:48Z",
+    "score": 70
+   },
+   {
+    "id": "bff44528dbd089",
+    "title": "אלי סטין: השחרור אחרי השתיקה",
+    "summary": "ראיון עם השחקנית אלי סטין על חוויותיה, שחרור כבוש וסדרתה החדשה במועצה הישראלית, שבה היא מאפשרת לעצמה דברים שהיא לא הרשתה לעצמה בעבר.",
+    "kicker": "סלבס",
+    "url": "https://www.ynet.co.il/entertainment/article/yokra14998012",
+    "src": "ynet-cult",
+    "src_name": "ynet תרבות",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/SkAfKoB117l/SkAfKoB117l_0_0_1920_1080_0_medium.jpg",
+    "credit": "ynet תרבות",
+    "ts": "2026-12-24T22:00:00Z",
+    "score": 72
+   },
+   {
+    "id": "169d0f9b70509b",
+    "title": "סיכום שנת התרבות: 2024 היתה שנה היסטורית",
+    "summary": "סקירה של אירועי התרבות החשובים של 2024, מ'האודיסיאה' דרך GTA6 ועד להופעות של מדונה וטיילור סוויפט.",
+    "kicker": "תרבות",
+    "url": "https://www.ynet.co.il/entertainment/article/yokra14993757",
+    "src": "ynet-cult",
+    "src_name": "ynet תרבות",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/15/HyS9WBUKzg/HyS9WBUKzg_0_0_850_479_0_medium.jpg",
+    "credit": "ynet תרבות",
+    "ts": "2026-12-24T22:00:00Z",
+    "score": 70
+   },
+   {
+    "id": "9dc0178a6e2f14",
+    "title": "עמיה ליבליך: הפסיכולוגית שטיפלה בחברה הישראלית",
+    "summary": "ראיון עם החוקרת עמיה ליבליך בגיל 87, על עבודתה על טראומה וגבורה בחברה הישראלית לאורך עשרות שנים, וכיצד הוא שונה לאחר 7 באוקטובר.",
+    "kicker": "תרבות",
+    "url": "https://www.ynet.co.il/entertainment/article/yokra14995911",
+    "src": "ynet-cult",
+    "src_name": "ynet תרבות",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/Sy3vijHWXg/Sy3vijHWXg_478_187_917_516_0_medium.jpg",
+    "credit": "ynet תרבות",
+    "ts": "2026-12-24T22:00:00Z",
+    "score": 68
+   },
+   {
+    "id": "95e9640a87463c",
+    "title": "אחרי העונה האחרונה של \"אמילי בפריז\": אירופה כמו פרסום",
+    "summary": "הסדרה מנטפליקס מסתיימת בעונה שישית שמעבירה את הגיבורה מחגיגות באיים היווניים לגראנד פרי במונקו, בהשקעה עמוקה בקמפיינים פרסומתיים על חשבון העלילה.",
+    "kicker": "סדרות",
+    "url": "https://www.ynet.co.il/entertainment/article/sjrcywowxg",
+    "src": "ynet-cult",
+    "src_name": "ynet תרבות",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/24/BJx076fXJQl/BJx076fXJQl_407_186_1400_789_0_medium.jpg",
+    "credit": "ynet תרבות",
+    "ts": "2026-12-25T06:00:00Z",
+    "score": 55
+   },
+   {
+    "id": "3aba91d29bdf99",
+    "title": "מיכאל מושונוב: מגידי גוב לסרט חדש",
+    "summary": "הסיפור של מיכאל מושונוב, בן הזוג של מונה וסנדרה, על עבודתו בסרט 'ואהבתְ' ועל צעדיו לעזוב את הצל של הוריו הפורחים.",
+    "kicker": "סינמה",
+    "url": "https://www.ynet.co.il/entertainment/article/yokra14996788",
+    "src": "ynet-cult",
+    "src_name": "ynet תרבות",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/SJzmKd8WXe/SJzmKd8WXe_0_0_1920_1080_0_medium.jpg",
+    "credit": "ynet תרבות",
+    "ts": "2026-12-24T22:00:00Z",
+    "score": 65
+   },
+   {
+    "id": "cac01bdfdba5d1",
+    "title": "'Harry Potter' כובש את HBO Max עם תכונות וחוויות חדשות",
+    "summary": "ב־110 טריטוריות בעולם, HBO Max הגדירה עדכון קנוני להכנסת הסדרה החדשה של 'הארי פוטר' בהשקעה של 200 מיליון דולר, עם ממשקים בנושא הוגוורטס וצליל מגי.",
+    "kicker": "בידור",
+    "url": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/",
+    "src": "variety",
+    "src_name": "Variety",
+    "lang": "en",
+    "img": "https://variety.com/wp-content/uploads/2026/12/HarryPotter-alastair-stout-dominic-mclaughlin-Christmas.jpg",
+    "credit": "Variety",
+    "ts": "2026-12-24T20:15:00Z",
+    "score": 65
+   },
+   {
+    "id": "b8b12280d9d603",
+    "title": "אלדד קובלנץ: מרדיו לשיפור מערכת החינוך",
+    "summary": "הממונה החדש על חינוך, אלדד קובלנץ, שעיצב את תעשיית הרדיו הישראלית, מתכוננת להטביע חותם על מערכת החינוך בתקופה מתוחה.",
+    "kicker": "מדיה",
+    "url": "https://www.ynet.co.il/entertainment/article/yokra14997248",
+    "src": "ynet-cult",
+    "src_name": "ynet תרבות",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/BJg2mi00Lb7l/BJg2mi00Lb7l_0_0_1920_1080_0_medium.jpg",
+    "credit": "ynet תרבות",
+    "ts": "2026-12-24T22:00:00Z",
+    "score": 62
+   }
+  ],
+  "il": [
+   {
+    "id": "9c668733c977de",
+    "title": "חשיפה: הסוכן הכפול שהפיל את השב״כ והנחה לוחמים למלכודות מוות",
+    "summary": "חודש לאחר גיוסו לשב״כ, סוכן התברר כסוכן כפול לחמאס, והעניק מידע מזוייף וסייע בביצוע פיגועים בהרוגים רבים לאורך שנתיים, בסיפור בגידה שמודפס לראשונה.",
+    "kicker": "ביטחון",
+    "url": "https://www.ynet.co.il/news/article/yokra14998841",
+    "src": "ynet",
+    "src_name": "ynet",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/24/yk15001472/yk15001472_0_0_1181_1232_0_medium.jpg",
+    "credit": "ynet",
+    "ts": "2026-12-25T04:31:07Z",
+    "score": 90
+   },
+   {
+    "id": "237827e520a925",
+    "title": "נחטף בחיים, ונהרג בתקיפת צה״ל | התחקיר בדבר מותו של סמ״ר תמיר נמרודי",
+    "summary": "צה״ל פרסם תחקיר המצביע על כך שסמ״ר נמרודי בן 18, שנחטף לעזה, נהרג בתקיפה אווירית של הצבא שתיים לאחר החטיפה, כאשר לצה״ל לא היה מידע על נוכחות חטופים במבנה שהותקף.",
+    "kicker": "ביטחון",
+    "url": "https://www.ynet.co.il/news/article/sjzxvyi11me",
+    "src": "ynet",
+    "src_name": "ynet",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/10/15/BJp5GTh6ll/BJp5GTh6ll_0_17_608_343_0_medium.jpg",
+    "credit": "ynet",
+    "ts": "2026-12-25T06:08:16Z",
+    "score": 85
+   },
+   {
+    "id": "c26112dc90d8c5",
+    "title": "איזנקוט ונתניהו התכנסו לשעה וחצי לאחר משלחת ארה\"ב",
+    "summary": "ראש הממשלה והאופוזיציה דנו בעדכונים מהפגישה עם נשיא ארה\"ב, במיוחד בנוגע לסיוע ביטחוני אמריקני.",
+    "kicker": "בחירות",
+    "url": "https://www.ynet.co.il/news/article/syotthowxx",
+    "src": "ynet",
+    "src_name": "ynet",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/15/ByQbWOAlQe/ByQbWOAlQe_0_0_850_479_0_medium.jpg",
+    "credit": "ynet",
+    "ts": "2026-12-25T10:13:16Z",
+    "score": 75
+   },
+   {
+    "id": "3329efeaeafe01",
+    "title": "תושב באקה אל-גרבייה נעצר בחשד לאיומים על חברת כנסת",
+    "summary": "חשוד מאקה אל-גרבייה הוארך במעצר בחשד שהיידה איומים נגד חברת הכנסת סומיה בשיר מהתנועה דמוקרטים; המשטרה בוחנת אם למעשים רקע פוליטי.",
+    "kicker": "ביטחון",
+    "url": "https://www.ynet.co.il/news/article/b1yg0aszxe",
+    "src": "ynet",
+    "src_name": "ynet",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/07/H1CdNe113OGe/H1CdNe113OGe_266_139_2577_1451_0_medium.jpg",
+    "credit": "ynet",
+    "ts": "2026-12-25T11:18:25Z",
+    "score": 72
+   },
+   {
+    "id": "b66d5229bdd41f",
+    "title": "איזנקוט מול נתניהו: משחק קלפים לפני הבחירות",
+    "summary": "אחרי פגישה קצרה של איזנקוט עם טראמפ, נתניהו זומן ללחץ פוליטי. עיתונאים מנתחים את המהלך הטקטי של ראש האופוזיציה במרוץ לבחירות 2026.",
+    "kicker": "בחירות",
+    "url": "https://www.maariv.co.il/news/politics/article-1402373",
+    "src": "maariv",
+    "src_name": "מעריב",
+    "lang": "he",
+    "img": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/1160324",
+    "credit": "מעריב",
+    "ts": "2026-12-25T10:51:50Z",
+    "score": 72
+   },
+   {
+    "id": "b348a1cae267a3",
+    "title": "3 מחבלים חוסלו ברצועה - בהם ראש חוליה שחדר לקיבוץ בארי ב-7/10",
+    "summary": "צה\"ל הודיע על חיסול שלושה פעילי חמאס ברצועה, בהם סגן מפקד שהשתתף בטבח 7 באוקטובר, וכן הרס אתרי ייצור אמצעי לחימה.",
+    "kicker": "ביטחון",
+    "url": "https://www.ynet.co.il/news/article/rkilv5sb7x",
+    "src": "ynet",
+    "src_name": "ynet",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/25/BJl3TB9j117e/BJl3TB9j117e_2_0_1279_720_0_medium.jpg",
+    "credit": "ynet",
+    "ts": "2026-12-25T08:01:18Z",
+    "score": 75
+   },
+   {
+    "id": "e109d2c49ca536",
+    "title": "עבריין הטיקטוק: כיצד הואשם ברצח התחמק מן המערכת שוב",
+    "summary": "חוקר מסוכן שהצטיין בהשפלת שוטרים ברשתות חברתיות הועבר מהכלא לעקיפין, בעודו עדיין נאשם ברצח ופחד מקרב משפחת הקורבן.",
+    "kicker": "ביטחון ודין",
+    "url": "https://www.ynet.co.il/news/article/by4maw9b7x",
+    "src": "ynet",
+    "src_name": "ynet",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/24/SkP0JCqWml/SkP0JCqWml_0_0_850_479_0_medium.jpg",
+    "credit": "ynet",
+    "ts": "2026-12-25T10:39:43Z",
+    "score": 70
+   },
+   {
+    "id": "4c1b2e2bb0670c",
+    "title": "חתונה בטלפון לפני ההוצאה להורג: עדויות קשות מאיראן על שיטות הדיכוי",
+    "summary": "תחקיר וול סטריט ג'ורנל חושף כיצד משטר איראן מדכא התקוממות באמצעות חצי מיליון מודיעים, עינויים, הוצאות להורג ואיומים על מתנגדים גם בחו\"ל.",
+    "kicker": "דכוי אנושי",
+    "url": "https://www.maariv.co.il/news/world/article-1402348",
+    "src": "maariv",
+    "src_name": "מעריב",
+    "lang": "he",
+    "img": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/988743",
+    "credit": "מעריב",
+    "ts": "2026-12-25T09:10:00Z",
+    "score": 70
+   },
+   {
+    "id": "7805d81a1538a9",
+    "title": "וינר תוקף את ליברמן: האולטימטום לחמאס אינו משכנע",
+    "summary": "יו\"ר ביטחוניסטים הטיל ספק בעמדות ליברמן כלפי חמאס ופקד את הרכב המשלחת הישראלית למפגש עם טראמפ בפלורידה.",
+    "kicker": "ביטחון",
+    "url": "https://www.maariv.co.il/news/politics/article-1402367",
+    "src": "maariv",
+    "src_name": "מעריב",
+    "lang": "he",
+    "img": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/1179237",
+    "credit": "מעריב",
+    "ts": "2026-12-25T10:18:31Z",
+    "score": 68
+   },
+   {
+    "id": "e3dfa643e96c73",
+    "title": "לקראת מוצ\"ש שלישי ברציפות של הפגנות בקפלן: אלה הכבישים שייחסמו בתל אביב",
+    "summary": "המשטרה נערכת בכוחות מתוגברים לאחת ההפגנות המתוכננות נגד הממשלה בקפלן, וסוגרת כבישים סמוכים למוקד המחאה במטרה למנוע אלימות וחסימת צירים.",
+    "kicker": "בחירות",
+    "url": "https://www.ynet.co.il/news/article/bkeqssibxg",
+    "src": "ynet",
+    "src_name": "ynet",
+    "lang": "he",
+    "img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/SJHC1194bmx/SJHC1194bmx_0_312_3000_1689_0_medium.jpg",
+    "credit": "ynet",
+    "ts": "2026-12-25T08:29:06Z",
+    "score": 70
+   },
+   {
+    "id": "479c4c8af6eb03",
+    "title": "אלוף לשעבר: הנוכחות בסוריה שונה מלבנון, העיניים מכוונות דרומה",
+    "summary": "מפקד פיקוד העורף לשעבר הסביר כי נוכחות צה\"ל בסוריה שונה מהמצב בלבנון, והזהיר מפני חזרה על טעויות העבר.",
+    "kicker": "ביטחון",
+    "url": "https://www.maariv.co.il/news/military/article-1402351",
+    "src": "maariv",
+    "src_name": "מעריב",
+    "lang": "he",
+    "img": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/1145337",
+    "credit": "מעריב",
+    "ts": "2026-12-25T09:17:42Z",
+    "score": 65
+   },
+   {
+    "id": "e997958b382f87",
+    "title": "ישראל על סף רתיחה? 71% מהציבור חוששים מאלימות בין המחנות",
+    "summary": "סקר חדש מגלה כי רוב ישראלים חוששים שהמתיחות הפוליטית תהפוך לעימותים אלימים בין תומכי ומתנגדי הממשלה, וחתירה עמוקה בחברה.",
+    "kicker": "בחירות",
+    "url": "https://www.walla.co.il/news/israel/383967735",
+    "src": "walla",
+    "src_name": "וואלה",
+    "lang": "he",
+    "img": null,
+    "credit": "וואלה",
+    "ts": "2026-12-25T06:42:48Z",
+    "score": 75
+   },
+   {
+    "id": "2e7b937d69fc42",
+    "title": "\"נפעל כבר במסגרת המחאה הקרובה\": ההנחיה החדשה של מפכ\"ל המשטרה",
+    "summary": "מפכ\"ל המשטרה דני לוי הנחה להגביר אכיפה פלילית נגד מתפרעים במחאה הקרובה בקפלן, בעוד פעילי ימין מזהירים מפני אכיפה בררנית והפגיעה בחופש ההפגנה.",
+    "kicker": "בחירות",
+    "url": "https://www.maariv.co.il/news/politics/article-1402340",
+    "src": "maariv",
+    "src_name": "מעריב",
+    "lang": "he",
+    "img": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/1178631",
+    "credit": "מעריב",
+    "ts": "2026-12-25T08:47:50Z",
+    "score": 65
+   },
+   {
+    "id": "2ac94db96587af",
+    "title": "ראש המוסד לשעבר חושף: בפעולת הביפרים, חיזבאללה הזמינה יותר מאשר הספקנו",
+    "summary": "ראש המוסד לשעבר יוסי כהן חקר את פעולת הביפרים המתפוצצים נגד חיזבאללה, וגילה כי הארגון הטרור הזמין כמויות כל כך גדולות של ההתקנים שהמטמונים לא הספיקו לייצור.",
+    "kicker": "ביטחון",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMURra05WSk5PT05LM3ZnS2t3SFNtVXRhWU1Ib0U0TXo0LXBBLTU1NWRYR2dpT01acWsxcS15ai1Ga0p4ajlnQkJGcGVWQ1ZPeTlOMFFSX1VFTlR4dmlMR01URXlOWVlrakh6SGtpZE1JQ3FESlJKOGZpSkF5eFZteXJ5WF9ZZFdCUGFpTG1oeXh1V1hoTlR6R2hwWUhtaFVVSDljVzE0ZkpzRmU3TlM4?oc=5",
+    "src": "toi",
+    "src_name": "Times of Israel",
+    "lang": "en",
+    "img": null,
+    "credit": "Times of Israel",
+    "ts": "2026-12-24T23:21:21Z",
+    "score": 85
+   }
+  ],
+  "ship": [
+   {
+    "id": "be761b05e6fd7b",
+    "title": "שתי טנקרים הותקפו מול עומאן",
+    "summary": "סוכנות ימית בריטית דיווחה על התקפה על שתי טנקרים מחוץ לחופי עומאן עם הרוגים, כחלק מהתגברות ההתקפות בתעלות הרווחה וההורמוז כרקע למתיחויות עם איראן.",
+    "kicker": "ביטחון ימי",
+    "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+    "src": "gcaptain",
+    "src_name": "gCaptain",
+    "lang": "en",
+    "img": null,
+    "credit": "gCaptain",
+    "ts": "2026-12-24T13:14:33Z",
+    "score": 75
+   },
+   {
+    "id": "4d3d51e07a3104",
+    "title": "קזפודפרודקטס מרחיבה פעילות בתעשיות אפייה וגרעינות",
+    "summary": "חברה קזחית רחבת היד מורחבת את תיקיית הייצור שלה לשטחי גרעינות וממתקים, במהלך שנה של הרחבות בשוקי גרעינות וסחורות חקלאיות.",
+    "kicker": "דגנים",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2ZuOVRPZDZBc3M3TUgwM1c1SXkwQjN3dGhSelRaUWhhemhYVFVmRzZKYy1zNnhUWnd6VjNfSkd5cnlVNXQ0elRlTUNqUExGQS13YkNITmh5UjRnZzRHUGUzaTBMSUlNTHNFcmZLWUlSOTZreVl6UWFGbnktbVZQQTBfZlNkT2toOFAzWWpsTkE2aXBzbnRfbTFzOTFzTEF0?oc=5",
+    "src": "worldgrain",
+    "src_name": "World Grain",
+    "lang": "en",
+    "img": null,
+    "credit": "World Grain",
+    "ts": "2026-12-24T12:30:07Z",
+    "score": 50
+   },
+   {
+    "id": "18296f34131c4c",
+    "title": "ה־10 כתבות הטובות ביותר של World Grain מ־2026",
+    "summary": "סיכום שנתי של כתבות מובילות בתחום הדגנים והגרעינות מ־2026 ברחבי העולם.",
+    "kicker": "דגנים",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQmJwM2VhZFVnLVV2WDItbVZsNGR3XzV5aXBPUGg1SGU0SGR2cE5hYm1xa1JiU254WlU5Y2JjYXRUYTQ4YTc0eklhWTAyNkhxc2czNEtXcHFRQjRLdm1pZ0RrVWxvYlRpdHZlXzBNbWcwakp0bExiVXFqdDQ5dlEzNnBPazB2NHBFYjlFUTNyTU9qQQ?oc=5",
+    "src": "worldgrain",
+    "src_name": "World Grain",
+    "lang": "en",
+    "img": null,
+    "credit": "World Grain",
+    "ts": "2026-12-24T12:00:29Z",
+    "score": 45
+   },
+   {
+    "id": "1c2d23225e295f",
+    "title": "תפוקת אורז בפיליפינים צפויה לירידה",
+    "summary": "סוכנות החקלאות האמריקאית מדווחת על ירידה צפויה בתפוקת הקטנות של אורז בפיליפינים, המשפיעה על שוקי הדגנים העולמיים ומחירי התבואה.",
+    "kicker": "דגנים",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjBHdldfOG02cmJQbjRfTjRBTm9jTHF2VkI0TE5fRzJyVmJ5MTA0ZF9aYVBiMTRPR2sxeS1iUkl3dHhfRms5b1ZDREJhZHluR0ViSHY4eGFFVnpBNkQwbm5kNF83M3cwNHhTeE9qN0NHbnVsYUNLWEUwb0VpZ3hWaDlTOVNuenNrWFBNb0hR?oc=5",
+    "src": "worldgrain",
+    "src_name": "World Grain",
+    "lang": "en",
+    "img": null,
+    "credit": "World Grain",
+    "ts": "2026-12-24T11:45:52Z",
+    "score": 45
+   }
+  ],
+  "tech": [
+   {
+    "id": "8de58f2cfe06a1",
+    "title": "סמארטפונים מתקפלים פרצו סוף־סוף לשוק עם ה־iPhone Duo של אפל",
+    "summary": "אפל השקה את ה־iPhone Duo, מכשיר מתקפל ראשון שלה, שהצליח להביא לסוף מחלוקות סביב הטכנולוגיה וגרם לתחרויות אנדרואיד להאיץ במיצוע שלהן.",
+    "kicker": "גאדג'טים",
+    "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+    "src": "wired",
+    "src_name": "Wired",
+    "lang": "en",
+    "img": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
+    "credit": "Wired",
+    "ts": "2026-12-25T11:00:00Z",
+    "score": 75
+   },
+   {
+    "id": "9a803bd4b01939",
+    "title": "ירידות בבורסה מתמתנות; השקל מתחזק ובנק הפועלים מכין פיטורים",
+    "summary": "מדדי בורסה ישראלית יורדים בקצב איטי, בעוד השקל מתחזק ופחות למעל 3.28 לדולר; בנק הפועלים צפוי לפטר מאות עובדים במסגרת תוכנית הרכסנה.",
+    "kicker": "שוק הון",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001568954#utm_source=RSS",
+    "src": "globes",
+    "src_name": "גלובס",
+    "lang": "he",
+    "img": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1620727983/direct/5501_ljnjbp.jpg",
+    "credit": "גלובס",
+    "ts": "2026-12-25T11:08:00Z",
+    "score": 68
+   },
+   {
+    "id": "74e6ca57eca567",
+    "title": "בנק הפועלים מגדיל תכנית פרישה ל-1,450 עובדים; הוצאה של חצי מיליארד שקל",
+    "summary": "בנק הפועלים הרחיב תכנית פרישה מרצון, וצפוי לרשום הוצאה של 550 מיליון שקל בדוחות 2026; המהלך יביא לחיסכון בעלויות אך עורר איום בשביתה מארגון העובדים.",
+    "kicker": "כלכלה",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001569037#utm_source=RSS",
+    "src": "globes",
+    "src_name": "גלובס",
+    "lang": "he",
+    "img": "https://res.cloudinary.com/globes/image/upload/v1735570154/direct/Yadin-Antebi_e7gjld.jpg",
+    "credit": "גלובס",
+    "ts": "2026-12-25T08:53:00Z",
+    "score": 70
+   },
+   {
+    "id": "550945b02c339d",
+    "title": "טראמפ יחתום על הצעה לחסום גישת סין לשבבים מתקדמים של ארה\"ב",
+    "summary": "הנשיא הודיע שיחתום על חוק המגביל את גישת סין לטכנולוגיות חישוב מתקדמות, תוך שמירה על סמכות דיסקרציונית לקבוע אילו שבבים ניתן למכור.",
+    "kicker": "סייבר וטכנולוגיה",
+    "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "src": "npr",
+    "src_name": "NPR",
+    "lang": "en",
+    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
+    "credit": "NPR",
+    "ts": "2026-12-25T10:56:42Z",
+    "score": 65
+   },
+   {
+    "id": "713636d3dd7136",
+    "title": "\"ידעתי שאני מצית אש\": ארז נחום מתחיל מחדש לאחר פסגה",
+    "summary": "ארז נחום, שיזם ופועל הון סיכון ישראלי, הקים קרן חדשה (ליאוקס) חודשים אחרי פיטוריו מאייפקס וביצע עסקה בהערכה של 240 מיליון שקל, בחזרה לשדה הקרבות ההשקעתי.",
+    "kicker": "סטארטאפים",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001568622#utm_source=RSS",
+    "src": "globes",
+    "src_name": "גלובס",
+    "lang": "he",
+    "img": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1798042620/RAM08019_copy_5_zc57rd.jpg",
+    "credit": "גלובס",
+    "ts": "2026-12-25T04:09:00Z",
+    "score": 75
+   },
+   {
+    "id": "011cc1176986b8",
+    "title": "הפעם פחות טוב: צחי אבו בחר איכות על פני קנייה כללית של מג'י סיטי",
+    "summary": "בעוד חברות נדל\"ן דורגות למכירה, אבו רכש חמישה נכסים בלבד בתמחור נמוך עקב הטל החוב העיקרוני, וממחיש את העדיפות של בחירה אסטרטגית בשוק כלכלי קשה.",
+    "kicker": "כלכלה וסטארטאפים",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001568978#utm_source=RSS",
+    "src": "globes",
+    "src_name": "גלובס",
+    "lang": "he",
+    "img": "https://res.cloudinary.com/globes/image/upload/c_auto,h_392,w_800/v1798137741/shutterstock_2468159841_cwf7ew.jpg",
+    "credit": "גלובס",
+    "ts": "2026-12-25T10:52:00Z",
+    "score": 60
+   },
+   {
+    "id": "72fd4e75dc77d2",
+    "title": "משתמשים חינם ב־X יכולים כעת לפרסם כתבות ארוכות",
+    "summary": "אלון מאסק הרחיב את תכונת הפוסטים הארוכים ב־X גם למשתמשים ללא מנוי, לאחר שהייתה זמינה בעבר רק לחברים משלמים.",
+    "kicker": "טכנולוגיה",
+    "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
+    "src": "engadget",
+    "src_name": "Engadget",
+    "lang": "en",
+    "img": "https://www.engadget.com/img/gallery/xs-free-users-can-now-post-long-form-articles/l-intro-1798196136.jpg",
+    "credit": "Engadget",
+    "ts": "2026-12-25T11:02:53Z",
+    "score": 55
+   },
+   {
+    "id": "d8bf21e5aaebf6",
+    "title": "הפועלים: תמריץ פרישה של כמעט מיליון שקל למטרת הצמצום",
+    "summary": "הנהלת הפועלים משיקה תוכנית פרישה מנצחת להפחתת כוח אדם, במטרה לחסוך 700 מיליון שקל והתעלמות מהוועד החדש.",
+    "kicker": "כלכלה",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001569038#utm_source=RSS",
+    "src": "globes",
+    "src_name": "גלובס",
+    "lang": "he",
+    "img": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1646762745/direct/WhatsApp_Image_2022-03-08_at_20.04.01_njmelv.jpg",
+    "credit": "גלובס",
+    "ts": "2026-12-25T10:36:00Z",
+    "score": 55
+   },
+   {
+    "id": "f204ddf16102e0",
+    "title": "מדינה ראשונה באירופה אוסרת על מכירת \"משקפי הסוטים\"",
+    "summary": "בעקבות תביעת ארגוני זכויות דיגיטליות, מדינה אירופאית אסרה את מכירת משקפיים חכמים עם מצלמה מובנית בשל חששות פרטיות.",
+    "kicker": "פרטיות",
+    "url": "https://www.geektime.co.il/first-country-to-ban-meta-ray-ban-smart-glasses/",
+    "src": "geektime",
+    "src_name": "גיקטיים",
+    "lang": "he",
+    "img": "https://cdn.geektime.co.il/wp-content/uploads/2026/10/HEY-META-1024x650.jpg",
+    "credit": "גיקטיים",
+    "ts": "2026-12-25T06:55:21Z",
+    "score": 60
+   },
+   {
+    "id": "1409c53f0b3772",
+    "title": "חברות AI מחזקות אספקה של שבבי זיכרון לשנים רבות",
+    "summary": "חברות בינה מלאכותית נכנסות להסכמי אספקה לטווח ארוך של עד 7 שנים לשבבי זיכרון, כדי להבטיח מתקני נתונים ולהימנע מעיכובים יקרים.",
+    "kicker": "שבבים",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+    "src": "tomshw",
+    "src_name": "Tom's Hardware",
+    "lang": "en",
+    "img": "https://cdn.mos.cms.futurecdn.net/7kzT6AooiLQM6sBGz8YDKg-1920-80.jpg",
+    "credit": "Samsung",
+    "ts": "2026-12-24T21:00:00Z",
+    "score": 75
+   },
+   {
+    "id": "bb89e41a925745",
+    "title": "הולנד חוסמת משקפיים חכמים של מטא בגלל חשיפת פרטיות",
+    "summary": "הולנד הפכה למדינה הראשונה בעולם שחוסמת את המכירה של משקפיים חכמים של מטא, וטוענת שהשימוש בהם עלול לגרום לפרצות פרטיות בקנה מידה גדול.",
+    "kicker": "פרטיות דיגיטלית",
+    "url": "https://www.thetimes.com/uk/technology-uk/article/dutch-court-bans-meta-smart-glasses-netherlands-tr2f8lmbp",
+    "src": "thetimes",
+    "src_name": "The Times",
+    "lang": "en",
+    "img": null,
+    "credit": "The Times",
+    "ts": "2026-12-25T03:34:31Z",
+    "score": 65
+   },
+   {
+    "id": "3db8d5d122aa00",
+    "title": "נחושת: חוסם 332 מיליארד דולר בהשקעות כרייה למרות ירידת מחירים",
+    "summary": "מחירי נחושת נמצאים בשפל שנתי, אך נדרשת השקעה של 332 מיליארד דולר בכרייה חדשה כדי לסגור פער היצע צפוי עד 2050.",
+    "kicker": "סחורות",
+    "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+    "src": "cnbc",
+    "src_name": "CNBC",
+    "lang": "en",
+    "img": null,
+    "credit": "CNBC",
+    "ts": "2026-12-25T02:26:05Z",
+    "score": 65
+   },
+   {
+    "id": "04b84f015751cb",
+    "title": "הכלכלה הישראלית מפתיעה לטובה – אבל אסור לבנות על זה את התקציב",
+    "summary": "הכלכלה הישראלית הראתה ביצועים טובים יותר מהצפוי, אך כלכלנים מזהירים מפני שימוש בנתונים אלה כבסיס להוצאות תקציביות חדשות בעקבות אי-ודאויות.",
+    "kicker": "כלכלה",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ITmJ6VmV0NVBxNlM0eEVmMlZ6RDZhUVZGNWVqZGM3N2RNSUtlZFhrbk95THR4VmR2cmtzaHZfbU0yOVdpZkhBb3Z6S0x1YzhMYTZrUWVnTUU3MTdCVDhJYzhyeGk3X19r?oc=5",
     "src": "calcalist",
     "src_name": "כלכליסט",
     "lang": "he",
     "img": null,
     "credit": "כלכליסט",
-    "ts": "2026-12-24T10:37:00Z",
-    "score": 70
-   },
-   {
-    "id": "dc3faf22f52419",
-    "title": "AI מאיים על ביטחון מקוון, אך שידורי מלחמת־קור סודיים עדיין בלתי פריצים",
-    "summary": "תחנות שידור צופן קודומות מימי הקרב הקור משדרות אותות מקודדים שלא ניתן לפענח, בעוד AI הופכת לאיום הולך וגדל על הביטחון הסייבר.",
-    "kicker": "ביטחון",
-    "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-    "src": "npr",
-    "src_name": "NPR",
-    "lang": "en",
-    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3914x2735+0+0/resize/3914x2735!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2Fca%2F72a704a640c8af4769c639b6a87e%2Fap21078382174970.jpg",
-    "credit": "NPR",
-    "ts": "2026-12-24T10:00:00Z",
+    "ts": "2026-12-25T05:00:00Z",
     "score": 60
    },
    {
-    "id": "afb5de3acfc742",
-    "title": "סם אלטמן קורא להקמת סוכנות פדרלית לביטחון AI",
-    "summary": "מנכ״ל OpenAI טען שמודלי AI כיום עדיפים מבני אדם בתחומים חשובים, וביטחון AI דורש התערבות ממשלתית בחקיקה וברגולציה חדשה.",
-    "kicker": "מודלים",
-    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "src": "techcrunch",
-    "src_name": "TechCrunch",
+    "id": "809a71a9683a51",
+    "title": "4 דגמי טסלה חדשים בעולם ב־2027",
+    "summary": "טסלה מתכננת השקות משמעותיות ב־2027, כולל דגם חדש לחלוטין, וריאנט חדש ופרידה מאחד הרכבים המעוררי המחלוקת ביותר שלה.",
+    "kicker": "גאדג׳טים",
+    "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+    "src": "engadget",
+    "src_name": "Engadget",
     "lang": "en",
-    "img": null,
-    "credit": "TechCrunch",
-    "ts": "2026-12-23T22:19:38Z",
-    "score": 80
+    "img": "https://www.engadget.com/img/gallery/4-new-tesla-models-making-their-debut-in-2027/l-intro-1798086239.jpg",
+    "credit": "Engadget",
+    "ts": "2026-12-24T21:00:00Z",
+    "score": 65
    }
   ]
  },
@@ -1340,62 +1228,62 @@
  "weather": [
   {
    "name": "חיפה",
-   "t": 21,
+   "t": 24,
    "txt": "בהיר",
    "ic": "☀️",
    "code": 0,
-   "wind": 23,
-   "hum": 25,
+   "wind": 10,
+   "hum": 27,
    "days": [
     {
      "date": "2026-12-25",
-     "max": 25,
-     "min": 17,
+     "max": 24,
+     "min": 16,
      "ic": "☁️",
      "rain": 0
     },
     {
      "date": "2026-12-26",
      "max": 18,
-     "min": 12,
-     "ic": "🌫",
-     "rain": 28
+     "min": 13,
+     "ic": "☁️",
+     "rain": 33
     },
     {
      "date": "2026-12-27",
-     "max": 19,
+     "max": 18,
      "min": 12,
      "ic": "⛅",
-     "rain": 10
+     "rain": 13
     }
    ]
   },
   {
    "name": "תל אביב",
-   "t": 20,
+   "t": 25,
    "txt": "בהיר",
    "ic": "☀️",
    "code": 0,
-   "wind": 2,
-   "hum": 32,
+   "wind": 6,
+   "hum": 40,
    "days": [
     {
      "date": "2026-12-25",
      "max": 25,
-     "min": 17,
+     "min": 15,
      "ic": "☁️",
      "rain": 0
     },
     {
      "date": "2026-12-26",
      "max": 20,
-     "min": 12,
+     "min": 14,
      "ic": "🌦",
-     "rain": 25
+     "rain": 28
     },
     {
      "date": "2026-12-27",
-     "max": 20,
+     "max": 19,
      "min": 10,
      "ic": "🌫",
      "rain": 0
@@ -1404,17 +1292,17 @@
   },
   {
    "name": "ירושלים",
-   "t": 16,
+   "t": 21,
    "txt": "בהיר",
    "ic": "☀️",
    "code": 0,
-   "wind": 2,
-   "hum": 30,
+   "wind": 5,
+   "hum": 25,
    "days": [
     {
      "date": "2026-12-25",
-     "max": 22,
-     "min": 14,
+     "max": 21,
+     "min": 13,
      "ic": "☁️",
      "rain": 0
     },
@@ -1429,56 +1317,56 @@
      "date": "2026-12-27",
      "max": 16,
      "min": 8,
-     "ic": "⛅",
-     "rain": 0
+     "ic": "☁️",
+     "rain": 3
     }
    ]
   },
   {
    "name": "טבריה",
-   "t": 18,
-   "txt": "בהיר ברובו",
-   "ic": "🌤",
-   "code": 1,
-   "wind": 6,
-   "hum": 45,
+   "t": 26,
+   "txt": "בהיר",
+   "ic": "☀️",
+   "code": 0,
+   "wind": 8,
+   "hum": 25,
    "days": [
     {
      "date": "2026-12-25",
-     "max": 27,
-     "min": 16,
+     "max": 26,
+     "min": 17,
      "ic": "☁️",
      "rain": 0
     },
     {
      "date": "2026-12-26",
-     "max": 23,
-     "min": 14,
+     "max": 20,
+     "min": 13,
      "ic": "☁️",
-     "rain": 13
+     "rain": 23
     },
     {
      "date": "2026-12-27",
-     "max": 22,
+     "max": 21,
      "min": 12,
-     "ic": "⛅",
+     "ic": "☁️",
      "rain": 0
     }
    ]
   },
   {
    "name": "באר שבע",
-   "t": 19,
+   "t": 27,
    "txt": "בהיר",
    "ic": "☀️",
    "code": 0,
-   "wind": 16,
-   "hum": 32,
+   "wind": 4,
+   "hum": 21,
    "days": [
     {
      "date": "2026-12-25",
-     "max": 26,
-     "min": 14,
+     "max": 27,
+     "min": 12,
      "ic": "☁️",
      "rain": 0
     },
@@ -1487,12 +1375,12 @@
      "max": 19,
      "min": 12,
      "ic": "🌫",
-     "rain": 13
+     "rain": 23
     },
     {
      "date": "2026-12-27",
      "max": 18,
-     "min": 9,
+     "min": 10,
      "ic": "🌫",
      "rain": 0
     }
@@ -1500,16 +1388,16 @@
   },
   {
    "name": "אילת",
-   "t": 19,
+   "t": 28,
    "txt": "בהיר ברובו",
    "ic": "🌤",
    "code": 1,
-   "wind": 2,
-   "hum": 52,
+   "wind": 9,
+   "hum": 21,
    "days": [
     {
      "date": "2026-12-25",
-     "max": 29,
+     "max": 28,
      "min": 18,
      "ic": "☁️",
      "rain": 0
@@ -1526,7 +1414,7 @@
      "max": 23,
      "min": 16,
      "ic": "☁️",
-     "rain": 3
+     "rain": 0
     }
    ]
   }
@@ -1542,7 +1430,7 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 94
+   "ms": 109
   },
   {
    "id": "ynet-cult",
@@ -1550,7 +1438,7 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 271
+   "ms": 145
   },
   {
    "id": "walla",
@@ -1558,7 +1446,7 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 1008
+   "ms": 867
   },
   {
    "id": "maariv",
@@ -1566,9 +1454,7 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 430,
-   "via": "Google News",
-   "first_error": "403 Client Error: Forbidden for url: https://www.maariv.co.il/Rss/RssChadashot"
+   "ms": 496
   },
   {
    "id": "globes",
@@ -1576,7 +1462,7 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 345
+   "ms": 424
   },
   {
    "id": "calcalist",
@@ -1584,7 +1470,7 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 400,
+   "ms": 321,
    "via": "Google News",
    "first_error": "403 Client Error: Forbidden for url: https://www.calcalist.co.il/"
   },
@@ -1592,11 +1478,9 @@
    "id": "geektime",
    "name": "גיקטיים",
    "ok": true,
-   "fresh": 6,
+   "fresh": 7,
    "error": null,
-   "ms": 230,
-   "via": "Google News",
-   "first_error": "403 Client Error: Forbidden for url: https://www.geektime.co.il/feed/"
+   "ms": 1868
   },
   {
    "id": "toi",
@@ -1604,7 +1488,7 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 413,
+   "ms": 434,
    "via": "Google News",
    "first_error": "403 Client Error: Forbidden for url: https://www.timesofisrael.com/feed/"
   },
@@ -1614,7 +1498,7 @@
    "ok": true,
    "fresh": 0,
    "error": null,
-   "ms": 126
+   "ms": 154
   },
   {
    "id": "newsweek",
@@ -1623,7 +1507,7 @@
    "fresh": 12,
    "error": null,
    "feed": "https://www.newsweek.com/rss",
-   "ms": 362
+   "ms": 289
   },
   {
    "id": "thetimes",
@@ -1631,7 +1515,7 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 718
+   "ms": 516
   },
   {
    "id": "bbc",
@@ -1639,7 +1523,7 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 215
+   "ms": 158
   },
   {
    "id": "guardian",
@@ -1647,7 +1531,7 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 476,
+   "ms": 512,
    "via": "Google News",
    "first_error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss"
   },
@@ -1655,9 +1539,9 @@
    "id": "sky",
    "name": "Sky News",
    "ok": true,
-   "fresh": 5,
+   "fresh": 4,
    "error": null,
-   "ms": 490
+   "ms": 112
   },
   {
    "id": "npr",
@@ -1665,7 +1549,7 @@
    "ok": true,
    "fresh": 10,
    "error": null,
-   "ms": 105
+   "ms": 123
   },
   {
    "id": "cnbc",
@@ -1673,47 +1557,47 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 318
+   "ms": 68
   },
   {
    "id": "wired",
    "name": "Wired",
    "ok": true,
-   "fresh": 7,
+   "fresh": 12,
    "error": null,
-   "ms": 59
+   "ms": 117
   },
   {
    "id": "verge",
    "name": "The Verge",
    "ok": true,
-   "fresh": 10,
+   "fresh": 8,
    "error": null,
-   "ms": 48
+   "ms": 74
   },
   {
    "id": "techcrunch",
    "name": "TechCrunch",
    "ok": true,
-   "fresh": 11,
+   "fresh": 6,
    "error": null,
-   "ms": 41
+   "ms": 80
   },
   {
    "id": "ars",
    "name": "Ars Technica",
    "ok": true,
-   "fresh": 12,
+   "fresh": 5,
    "error": null,
-   "ms": 76
+   "ms": 80
   },
   {
    "id": "mittr",
    "name": "MIT Technology Review",
    "ok": true,
-   "fresh": 4,
+   "fresh": 2,
    "error": null,
-   "ms": 89
+   "ms": 68
   },
   {
    "id": "engadget",
@@ -1721,7 +1605,7 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 86
+   "ms": 89
   },
   {
    "id": "tomshw",
@@ -1729,33 +1613,31 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 281
+   "ms": 269
   },
   {
    "id": "gcaptain",
    "name": "gCaptain",
    "ok": true,
-   "fresh": 7,
+   "fresh": 2,
    "error": null,
-   "ms": 50
+   "ms": 65
   },
   {
    "id": "splash",
    "name": "Splash247",
    "ok": true,
-   "fresh": 12,
+   "fresh": 5,
    "error": null,
-   "ms": 315,
-   "via": "Google News",
-   "first_error": "415 Client Error: Unsupported Media Type for url: https://splash247.com/feed/"
+   "ms": 353
   },
   {
    "id": "hellenic",
    "name": "Hellenic Shipping News",
    "ok": true,
-   "fresh": 12,
+   "fresh": 0,
    "error": null,
-   "ms": 137
+   "ms": 100
   },
   {
    "id": "hsn-drybulk",
@@ -1763,31 +1645,31 @@
    "ok": true,
    "fresh": 0,
    "error": null,
-   "ms": 121
+   "ms": 77
   },
   {
    "id": "hsn-commodity",
    "name": "Hellenic · סחורות (תבואה, פחם, ברזל)",
    "ok": true,
-   "fresh": 3,
+   "fresh": 0,
    "error": null,
-   "ms": 93
+   "ms": 46
   },
   {
    "id": "hsn-freight",
    "name": "Hellenic · הובלה (Freight)",
    "ok": true,
-   "fresh": 3,
+   "fresh": 0,
    "error": null,
-   "ms": 91
+   "ms": 41
   },
   {
    "id": "hsn-ports",
    "name": "Hellenic · נמלים",
    "ok": true,
-   "fresh": 5,
+   "fresh": 0,
    "error": null,
-   "ms": 93
+   "ms": 52
   },
   {
    "id": "hsn-security",
@@ -1795,15 +1677,15 @@
    "ok": true,
    "fresh": 0,
    "error": null,
-   "ms": 93
+   "ms": 52
   },
   {
    "id": "worldgrain",
    "name": "World Grain",
    "ok": true,
-   "fresh": 10,
+   "fresh": 12,
    "error": null,
-   "ms": 188,
+   "ms": 531,
    "via": "Google News",
    "first_error": "הפיד ריק או לא תקין"
   },
@@ -1813,7 +1695,7 @@
    "ok": true,
    "fresh": 10,
    "error": null,
-   "ms": 276
+   "ms": 62
   },
   {
    "id": "thr",
@@ -1821,7 +1703,7 @@
    "ok": true,
    "fresh": 10,
    "error": null,
-   "ms": 58
+   "ms": 225
   },
   {
    "id": "deadline",
@@ -1829,17 +1711,17 @@
    "ok": true,
    "fresh": 12,
    "error": null,
-   "ms": 49
+   "ms": 90
   },
   {
    "id": "ai",
    "name": "תרגום ועריכה (Claude)",
-   "ok": true,
-   "fresh": 139,
-   "error": null,
+   "ok": false,
+   "fresh": 88,
+   "error": "HTTPSConnectionPool(host='api.anthropic.com', port=443): Max retries exceeded with url: /v1/messages (Caused by NameResolutionError(\"HTTPSConnection(host='api.a",
    "tokens": {
-    "in": 33459,
-    "out": 18853
+    "in": 25340,
+    "out": 13227
    }
   },
   {
